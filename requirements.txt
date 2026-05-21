@@ -1,0 +1,4 @@
+tensorflow>=2.12,<2.16
+streamlit>=1.32
+Pillow>=9.0
+numpy>=1.23
